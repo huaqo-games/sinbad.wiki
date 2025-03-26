@@ -1,4 +1,10 @@
+- 2D
 - Naturschuetzer in einem Brachland
+   - Waldgeister aus Prinzessin Mononoke
+- Anfangssequenz vom Wald intakt und brennend
+- Wald ist abgebrannt und man baut ihn wieder auf
+- Motto: To see with eyes unclouded by hate
+- Farming aber auch Kämpfen
 - Jahreszeiten -> mehrere Generationen von Bienenstaemmen
 - Kasten sauber machen
 
