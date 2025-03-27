@@ -12,3 +12,12 @@
 - 2. Zuckerwasser aufstellen
 - 3. Kaesten aufstellen
 - 4. Baueme pflanzen
+
+- Variable Samenanzahl
+- Anzeige Samenanzahl
+- Sammen anpflanzen
+    - Wenn input
+        - Samenanzahl reduzieren
+        - Samentexture auf spielfeld zeichnen
+- Wachstum von Pflanze
+    - Abhaenging von Wassergehalt und Timer und reden
